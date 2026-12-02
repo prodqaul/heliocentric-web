@@ -1,9 +1,10 @@
 import React from 'react';
 import Image from 'next/image';
+import EzaExploreCta from './EzaExploreCta';
 
 export default function WhatWeDo() {
-  const ezaClimaviseUrl = process.env.NEXT_PUBLIC_EZA_CLIMAVISE_URL || '#climavise-platform';
-  const climaviseUrl = process.env.NEXT_PUBLIC_CLIMAVISE_URL || '#';
+  const ezaClimaviseUrl = process.env.NEXT_PUBLIC_EZA_CLIMAVISE_URL?.trim() || '';
+  const climaviseUrl = process.env.NEXT_PUBLIC_CLIMAVISE_URL?.trim() || '#';
 
   const pillars = [
     {
@@ -142,15 +143,7 @@ export default function WhatWeDo() {
               remote areas.
             </p>
             <div className="flex justify-center">
-              <a
-                href={ezaClimaviseUrl}
-                {...(ezaClimaviseUrl.startsWith('http')
-                  ? { target: '_blank', rel: 'noopener noreferrer' }
-                  : {})}
-                className="inline-flex min-w-[190px] items-center justify-center rounded-lg bg-green-600 px-8 py-2.5 text-base font-semibold text-white shadow-md transition-all duration-300 hover:bg-green-700 hover:shadow-lg"
-              >
-                Explore Platform
-              </a>
+              <EzaExploreCta url={ezaClimaviseUrl} />
             </div>
           </div>
 
