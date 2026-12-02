@@ -5,43 +5,43 @@ export default function Services() {
   const services = [
     {
       title: 'AI Crop Disease & Nutrient Diagnostics',
-      badge: 'Eza Climavise',
+      badge: 'Climavise',
       description: 'Instant, accurate, and offline-capable crop disease, pest, and nutrient deficiency detection.',
       image: '/agriculture.jpeg'
     },
     {
       title: 'Agro-Input Ordering & Delivery',
-      badge: 'Eza Climavise',
+      badge: 'Climavise',
       description: 'From diagnosis to treatment, end-to-end agro-input ordering and delivery for farmers.',
       image: '/home.png'
     },
     {
       title: 'Drone-as-a-Service',
-      badge: 'Eza Climavise',
+      badge: 'Climavise',
       description: 'Field health mapping for large farms and cooperatives with actionable crop insights.',
       image: '/agriculture.jpeg'
     },
     {
       title: '24/7 Satellite & Radar Surveillance',
-      badge: 'Climavise',
+      badge: 'Eza Climavise',
       description: 'Continuous optical and SAR radar monitoring through clouds and darkness to detect illegal logging and land clearing.',
       image: '/service-satellite-radar.jpg'
     },
     {
       title: 'Drone Aerial Verification',
-      badge: 'Climavise',
+      badge: 'Eza Climavise',
       description: 'Autonomous 4K UAV dispatch to satellite-flagged coordinates to verify incidents, slash false positives, and gather evidence.',
       image: '/service-drone-inspection.jpg'
     },
     {
       title: 'IoT Acoustic & Ground Sensors',
-      badge: 'Climavise',
+      badge: 'Eza Climavise',
       description: 'Ground and aquatic sensors detecting real-time sounds of chainsaws, gunshots, vehicles, and seismic vibrations in remote areas.',
       image: '/service-iot-sensor.jpg'
     },
     {
       title: 'Wildlife & Habitat Protection',
-      badge: 'Climavise',
+      badge: 'Eza Climavise',
       description: 'Baseline movement mapping and boundary breach detection to protect vulnerable species and mitigate human-wildlife conflict.',
       image: '/service-wildlife-tracking.jpg'
     },
@@ -53,7 +53,7 @@ export default function Services() {
     },
     {
       title: 'Field Support & Extension Services',
-      badge: 'Eza Climavise',
+      badge: 'Climavise',
       description: 'Human support when technology needs a human touch—extension services for farmers adopting AI tools.',
       image: '/home.png'
     },
@@ -69,8 +69,8 @@ export default function Services() {
           <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mb-4">Our Services</h2>
           <div className="w-24 h-1 bg-green-600 mx-auto mb-6"></div>
           <p className="text-base sm:text-lg text-gray-600 max-w-2xl mx-auto">
-            Comprehensive services spanning precision agriculture with Eza Climavise and
-            environmental intelligence with Climavise.
+            Comprehensive services spanning precision agriculture with Climavise and
+            environmental intelligence with Eza Climavise.
           </p>
         </div>
 

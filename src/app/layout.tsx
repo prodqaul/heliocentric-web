@@ -13,12 +13,16 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Climavise tech | Heal the Land. Feed the People. Protect the Future.",
+  title: "Climavise | Heal the Land. Feed the People. Protect the Future.",
   description:
-    "AI-driven platforms for sustainable agriculture and environmental protection. Eza Climavise delivers agriculture intelligence; Climavise delivers environmental intelligence across forests, wetlands, and vital ecosystems.",
+    "AI-driven platforms for sustainable agriculture and environmental protection. Climavise delivers agriculture intelligence; Eza Climavise delivers environmental intelligence across forests, wetlands, and vital ecosystems.",
   keywords:
     "Climavise, Eza Climavise, AI agriculture, precision agriculture, crop disease detection, forest protection, deforestation detection, satellite radar, environmental surveillance, conservation, Rwanda, Africa, GLOC 2026",
-  authors: [{ name: "Climavise tech" }],
+  authors: [{ name: "Climavise" }],
+  icons: {
+    icon: "/climavise_logo.png",
+    apple: "/climavise_logo.png",
+  },
 };
 
 export const viewport = {

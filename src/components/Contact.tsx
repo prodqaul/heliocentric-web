@@ -18,7 +18,7 @@ export default function Contact() {
                 </div>
                 <div>
                   <p className="font-medium">Email</p>
-                  <p className="text-gray-300">info@heliocentricsystem.com</p>
+                  <p className="text-gray-300">info@ezaclimavise.com</p>
                 </div>
               </div>
               <div className="flex items-center">
