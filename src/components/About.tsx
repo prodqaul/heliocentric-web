@@ -16,17 +16,17 @@ export default function About() {
           <div>
             <h3 className="text-2xl font-bold text-gray-900 mb-6">Who We Are</h3>
             <p className="text-lg text-gray-600 mb-6 leading-relaxed">
-              Heliocentric System Group is a purpose-driven deep-tech company at the intersection of
+              Climavise is a purpose-driven deep-tech company at the intersection of
               precision agriculture and environmental sustainability. Through our platforms, we turn
               data into action—and action into lasting impact.
             </p>
             <p className="text-lg text-gray-600 mb-4 leading-relaxed">
-              <strong>Climavise</strong> delivers environmental intelligence: satellite radar, AI,
-              IoT sensors, and drone verification that help communities and conservation authorities
-              protect forests, wetlands, rivers, lakes, and marine ecosystems.
+              <strong>Eza Climavise</strong> delivers environmental intelligence: satellite radar,
+              AI, IoT sensors, and drone verification that help communities and conservation
+              authorities protect forests, wetlands, rivers, lakes, and marine ecosystems.
             </p>
             <p className="text-lg text-gray-600 leading-relaxed">
-              <strong>Eza Climavise</strong> delivers agriculture intelligence: AI-powered crop
+              <strong>Climavise</strong> delivers agriculture intelligence: AI-powered crop
               diagnostics, agro-input support, and drone field mapping that empower farmers to
               protect their harvests—accessible via smartphone, the SAROK handheld device, and
               Drone-as-a-Service.
@@ -48,7 +48,7 @@ export default function About() {
             <p className="text-lg text-gray-600 leading-relaxed">
               Still a secondary school student, Moise committed himself to building solutions.
               Incubated at the African Centre of Excellence in Data Science, University of Rwanda,
-              that vision grew into Climavise for environmental protection and Eza Climavise for
+              that vision grew into Eza Climavise for environmental protection and Climavise for
               precision agriculture—recognized by the International Astronautical Federation and
               selected for presentation at GLOC 2026.
             </p>

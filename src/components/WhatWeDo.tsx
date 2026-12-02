@@ -2,6 +2,9 @@ import React from 'react';
 import Image from 'next/image';
 
 export default function WhatWeDo() {
+  const ezaClimaviseUrl = process.env.NEXT_PUBLIC_EZA_CLIMAVISE_URL || '#climavise-platform';
+  const climaviseUrl = process.env.NEXT_PUBLIC_CLIMAVISE_URL || '#';
+
   const pillars = [
     {
       title: 'Satellite & Radar Surveillance',
@@ -128,30 +131,6 @@ export default function WhatWeDo() {
                   Eza Climavise
                 </span>
                 <span className="text-2xl font-extrabold text-gray-900">
-                  Agriculture Intelligence
-                </span>
-              </h3>
-            </div>
-            <p className="text-gray-600 mb-6 leading-relaxed">
-              An AI-powered crop diagnostics platform that identifies diseases, pests, and nutrient
-              deficiencies in as little as 1.8 seconds. Available via smartphone app, the SAROK
-              handheld device for non-smartphone users, and a Drone-as-a-Service solution for large
-              farms and cooperatives.
-            </p>
-            <div className="flex justify-center">
-              <button className="inline-flex min-w-[190px] items-center justify-center rounded-lg bg-green-600 px-8 py-2.5 text-base font-semibold text-white shadow-md transition-all duration-300 hover:bg-green-700 hover:shadow-lg">
-                Review
-              </button>
-            </div>
-          </div>
-
-          <div className="group bg-white rounded-2xl p-8 border border-blue-100 shadow-lg hover:shadow-2xl hover:-translate-y-1 transition-all duration-300">
-            <div className="mb-6">
-              <h3 className="flex flex-col gap-1 leading-tight">
-                <span className="text-sm md:text-base font-semibold uppercase tracking-[0.18em] text-blue-700">
-                  Climavise
-                </span>
-                <span className="text-2xl font-extrabold text-gray-900">
                   Environmental Intelligence
                 </span>
               </h3>
@@ -164,7 +143,40 @@ export default function WhatWeDo() {
             </p>
             <div className="flex justify-center">
               <a
-                href="#climavise-platform"
+                href={ezaClimaviseUrl}
+                {...(ezaClimaviseUrl.startsWith('http')
+                  ? { target: '_blank', rel: 'noopener noreferrer' }
+                  : {})}
+                className="inline-flex min-w-[190px] items-center justify-center rounded-lg bg-green-600 px-8 py-2.5 text-base font-semibold text-white shadow-md transition-all duration-300 hover:bg-green-700 hover:shadow-lg"
+              >
+                Explore Platform
+              </a>
+            </div>
+          </div>
+
+          <div className="group bg-white rounded-2xl p-8 border border-blue-100 shadow-lg hover:shadow-2xl hover:-translate-y-1 transition-all duration-300">
+            <div className="mb-6">
+              <h3 className="flex flex-col gap-1 leading-tight">
+                <span className="text-sm md:text-base font-semibold uppercase tracking-[0.18em] text-blue-700">
+                  Climavise
+                </span>
+                <span className="text-2xl font-extrabold text-gray-900">
+                  Agriculture Intelligence
+                </span>
+              </h3>
+            </div>
+            <p className="text-gray-600 mb-6 leading-relaxed">
+              An AI-powered crop diagnostics platform that identifies diseases, pests, and nutrient
+              deficiencies in as little as 1.8 seconds. Available via smartphone app, the SAROK
+              handheld device for non-smartphone users, and a Drone-as-a-Service solution for large
+              farms and cooperatives.
+            </p>
+            <div className="flex justify-center">
+              <a
+                href={climaviseUrl}
+                {...(climaviseUrl.startsWith('http')
+                  ? { target: '_blank', rel: 'noopener noreferrer' }
+                  : {})}
                 className="inline-flex min-w-[190px] items-center justify-center rounded-lg bg-blue-600 px-8 py-2.5 text-base font-semibold text-white shadow-md transition-all duration-300 hover:bg-blue-700 hover:shadow-lg"
               >
                 Explore Platform
@@ -173,13 +185,13 @@ export default function WhatWeDo() {
           </div>
         </div>
 
-        {/* Climavise Environmental Detail */}
+        {/* Eza Climavise Environmental Detail */}
         <div id="climavise-platform" className="scroll-mt-24">
           {/* 4-Phase Operational Workflow */}
           <div className="mb-20">
             <div className="text-center mb-10">
               <span className="inline-block rounded-full bg-blue-100 px-4 py-1.5 text-xs font-semibold uppercase tracking-[0.2em] text-blue-800 mb-3">
-                Climavise Platform
+                Eza Climavise Platform
               </span>
               <h3 className="text-xl md:text-2xl font-bold text-gray-900">
                 Our End-to-End Conservation Workflow
@@ -214,7 +226,7 @@ export default function WhatWeDo() {
                 Integrated Technology Architecture
               </h3>
               <p className="text-gray-600 max-w-2xl mx-auto text-base">
-                Climavise unifies space, aerial, and ground data streams into an actionable
+                Eza Climavise unifies space, aerial, and ground data streams into an actionable
                 decision-support pipeline.
               </p>
             </div>
@@ -298,7 +310,7 @@ export default function WhatWeDo() {
               </h3>
               <p className="text-gray-300 text-base sm:text-lg leading-relaxed mb-8">
                 Endorsed by the International Astronautical Federation and selected for presentation
-                at the Global Space Conference on Climate Change, Climavise is designed for real
+                at the Global Space Conference on Climate Change, Eza Climavise is designed for real
                 operational enforcement across forests, wetlands, lakes, and marine ecosystems.
               </p>
               <div className="grid grid-cols-2 sm:grid-cols-4 gap-4 text-center">
